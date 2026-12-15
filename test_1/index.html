@@ -1,0 +1,36 @@
+<!DOCTYPE html><!--document type declaration-->
+<html>
+    <head><!-- a container for metadata -->
+        <meta charset="utf-8"><!--charset: character encoding capable of encoding all characters on the web  -->
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><!--for browser compatibility: choose rendering engine to view the page in an correct view (for old ver. IE)  -->
+        <title></title><!--declaring the title, or name, of the HTML document. displayed in the browser's title bar-->
+        <meta name="description" content=""><!--keywords/snippet for search engines-->
+        <meta name="viewport" content="width=device-width"><!--the browser will (probably) render the width of the page at the width of its own screen -->
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" type="text/javascript"></script> 
+          <script>
+            const hour = new Date().getHours();
+
+            let page;
+            if (hour >= 5 && hour < 12) {
+                page= "index.html";
+            } else {
+                page ="noon.html";
+            }
+            window.location.replace(page);
+          </script>
+          </head>
+
+       <body>
+        
+        <div id="container">
+<video id="bgVideo" controls preload="true" autoplay loop muted>
+     <source src="media/baby_penguin_vid.mp4" type="video/mp4" /> 
+</video>     
+<div id="sidetitles" style="right: 0px; bottom: 0px; width: 100%;">
+ </div>
+ <script src="scriptmorning.js"></script>
+         
+
+    </body>
+</html>
