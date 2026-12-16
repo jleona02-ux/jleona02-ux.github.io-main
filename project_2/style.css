@@ -79,7 +79,7 @@ body {
 .intro-corner {
     position: fixed;
    top: 95%;
-    left: 15%;
+    left: 20%;
     font-size: 16px;
     line-height: 1.2;
     font-family: "testtypelefthand", sans-serif;
@@ -87,7 +87,7 @@ body {
 .intro-up {
     position: fixed;
     top: 2%;
-    left: 40%;
+    left: 43%;
     font-size: 16px;
     line-height: 1.2;
     font-family: "testtypelefthand", sans-serif;
